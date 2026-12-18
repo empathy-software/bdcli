@@ -2,14 +2,14 @@
 BDCLI
 ===
 
-[Base Docker](https://github.com/mikejw/base-docker) command line tool.
+[Base Docker](/docs/base-docker/README.md) command line tool.
 
 A wrapper CLI tool around base docker commands, including base docker installation
 and initial configuration on a new machine.  (Base Docker dependencies still required - Python 3, virtualenv, Ansible, Docker. The platform commands also require the AWS CLI.)
 
 Windows support is now available through WSL 2, Ubuntu, and Docker. Follow the
-[Windows setup guide](docs/windows.md) to install the prerequisites and the Linux
-binary of bdcli. The current version is **v1.6.0-dev (pre-release)**.
+[Windows setup guide](/docs/bdcli/docs/windows.md) to install the prerequisites and the Linux
+binary of bdcli. The current version is **v1.6.1**.
 
 Check the [releases](https://github.com/mikejw/bdcli/releases) page!
 
@@ -17,7 +17,7 @@ Check the [releases](https://github.com/mikejw/bdcli/releases) page!
 Commands
 ---
 
-These commands are available in the 1.6 release. That release is what exposes the platform features currently in development on Base Docker.
+These commands are available in the 1.6.1 release. That release is what exposes the platform features currently in development on Base Docker.
 
 `bdcli` with no arguments, `help`, `-h`, or `--help` prints the short command list. `--version` prints the version.
 

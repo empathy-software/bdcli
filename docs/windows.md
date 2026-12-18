@@ -2,7 +2,7 @@
 
 Windows support is available through **WSL 2, Ubuntu, and Docker**. Run bdcli
 and its dependencies inside Ubuntu. This guide takes a fresh Windows setup
-through installing the **v1.6.0-dev pre-release Linux binary** from GitHub.
+through installing the **v1.6.1 Linux binary** from GitHub.
 
 ## 1. Install WSL 2 and Ubuntu
 
@@ -138,8 +138,8 @@ run `sudo systemctl start docker` and check `systemctl status docker`.
 
 ## 5. Install bdcli from GitHub
 
-The current version is **v1.6.0-dev**, a **pre-release**. Open the
-[v1.6.0-dev release](https://github.com/mikejw/bdcli/releases/tag/v1.6.0-dev)
+The current version is **v1.6.1**. Open the
+[v1.6.1 release](https://github.com/mikejw/bdcli/releases/tag/v1.6.1)
 and expand **Assets**. Use the Linux binary, even though your host is Windows.
 Do not select GitHub's source-code archives.
 
@@ -169,8 +169,8 @@ bdcli --version
 bdcli --help
 ```
 
-Check that the reported version matches the `v1.6.0-dev` release. Ubuntu now has
+Check that the reported version matches the `v1.6.1` release. Ubuntu now has
 Python, virtualenv, Ansible, Docker configured for your user, and bdcli installed.
-Continue with the [README command reference](../README.md) when ready to run
+Continue with the [README command reference](/docs/bdcli/README.md) when ready to run
 `bdcli init`. The AWS CLI is an additional prerequisite only for the platform
 commands.
